@@ -1,0 +1,10 @@
+{
+    "SimpleVertex": {
+        "type": "vertex",
+        "file": "shaders/spinning_cube.vert"
+    },
+    "SimpleFragment": {
+        "type": "fragment",
+        "file": "shaders/spinning_cube.frag"
+    }
+}
